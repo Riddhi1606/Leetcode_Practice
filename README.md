@@ -2,7 +2,7 @@
 
 Welcome to my **LeetCode Practice Repository**!
 
-This repository contains my solutions to Data Structures and Algorithms (DSA) problems solved on [LeetCode](https://leetcode.com/).
+This repository contains my solutions to Data Structures and Algorithms (DSA) problems solved on [LeetCode](https://leetcode.com/u/Riddhi_0506/).
 
 I created this repository to improve my problem-solving skills, strengthen my programming fundamentals, and develop efficient coding approaches.
 
